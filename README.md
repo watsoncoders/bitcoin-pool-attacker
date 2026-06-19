@@ -28,7 +28,7 @@ No external dependencies required. Built entirely with **Python 3.7+ standard li
 
 
 # Clone or download the repository
-git clone https://github.com/your-username/bitcoin-pool-attacker.git
+git clone [https://github.com/watsoncoders/bitcoin-pool-attacker](https://github.com/watsoncoders/bitcoin-pool-attacker).git
 cd bitcoin-pool-attacker
 
 # Run directly (requires Python 3.7+)
